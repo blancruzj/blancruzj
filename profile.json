@@ -1,0 +1,174 @@
+{
+  "handle": "blancruzj",
+  "name": "Jorge Blancas Cruz",
+  "role": "Senior Full Stack Engineer",
+  "place": "Mérida, MX · Remote",
+  "board_label": "BLANCRUZJ DEV BOARD · REV 2026",
+  "lcd": [
+    [
+      "HOLA! I'M JORGE",
+      "BACKEND ENGINEER"
+    ],
+    [
+      "I BUILD MCP",
+      "SERVERS FOR AI"
+    ],
+    [
+      "FROM FIRMWARE",
+      "TO AI AGENTS"
+    ]
+  ],
+  "boot": [
+    {
+      "tag": "OK",
+      "name": "Circuits",
+      "line": "boards, firmware, robots",
+      "sprite": "chip"
+    },
+    {
+      "tag": "OK",
+      "name": "Full stack",
+      "line": "APIs, front ends, tests",
+      "sprite": "screen"
+    },
+    {
+      "tag": "OK",
+      "name": "Cloud",
+      "line": "platforms for whole companies",
+      "sprite": "cloud"
+    },
+    {
+      "tag": "OK",
+      "name": "AI agents",
+      "line": "MCP servers that give AI real tools",
+      "sprite": "bot",
+      "note": "2 MCP servers published on npm"
+    }
+  ],
+  "pinout_chip": "JBC-2027",
+  "pinout": [
+    [
+      "TypeScript",
+      1
+    ],
+    [
+      "Node.js",
+      1
+    ],
+    [
+      "Python",
+      1
+    ],
+    [
+      "MCP",
+      1
+    ],
+    [
+      "Azure",
+      1
+    ],
+    [
+      "JavaScript",
+      0
+    ],
+    [
+      "C# / .NET",
+      0
+    ],
+    [
+      "C / C++",
+      0
+    ],
+    [
+      "Bash",
+      0
+    ],
+    [
+      "Express",
+      0
+    ],
+    [
+      "GraphQL",
+      0
+    ],
+    [
+      "Serverless",
+      0
+    ],
+    [
+      "PostgreSQL",
+      0
+    ],
+    [
+      "Redis",
+      0
+    ],
+    [
+      "MongoDB",
+      0
+    ],
+    [
+      "AWS",
+      0
+    ],
+    [
+      "Docker",
+      0
+    ],
+    [
+      "Terraform",
+      0
+    ],
+    [
+      "Actions",
+      0
+    ],
+    [
+      "React",
+      0
+    ],
+    [
+      "Storybook",
+      0
+    ],
+    [
+      "Jest",
+      0
+    ],
+    [
+      "Postman",
+      0
+    ],
+    [
+      "ESP32",
+      0
+    ],
+    [
+      "STM32",
+      0
+    ],
+    [
+      "Arduino",
+      0
+    ],
+    [
+      "Raspberry Pi",
+      0
+    ],
+    [
+      "PLC",
+      0
+    ]
+  ],
+  "loop": [
+    "void loop() {",
+    "  keepBuilding();",
+    "}"
+  ],
+  "agents_note": "// AI agent? read llms.txt",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/blancasjc",
+    "email": "jorge@blancruzj.dev",
+    "npm": "https://www.npmjs.com/~blancruzj"
+  }
+}

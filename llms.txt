@@ -1,0 +1,23 @@
+# Jorge Blancas Cruz (blancruzj)
+
+> Senior Full Stack Engineer in Mérida, Yucatán, México, working remotely. Trained in Computational Embedded Systems; today I build backend platforms, cloud services and MCP servers that let AI agents use real APIs.
+
+## Focus
+
+- Backend: TypeScript, Node.js, Python, serverless, REST, GraphQL
+- Data: PostgreSQL, Redis, MongoDB, MySQL
+- Cloud and DevOps: Azure, AWS, Docker, Terraform, GitHub Actions
+- AI tooling: Model Context Protocol (MCP) servers
+- Background: embedded systems (ESP32, STM32, Arduino, Raspberry Pi, Siemens PLC)
+
+## Open source
+
+- [zapsign-mcp](https://github.com/blancruzj/zapsign-mcp): MCP server for ZapSign's e-signature API. Reads run freely, every write asks a human first, and the model sees a filtered copy of each answer. 48 tools, no runtime dependencies. On [npm](https://www.npmjs.com/package/zapsign-mcp) and the MCP Registry as io.github.blancruzj/zapsign-mcp.
+- [truora-mcp](https://github.com/blancruzj/truora-mcp): unofficial MCP server for Truora's identity API. 177 tools, writes off by default, IDs and personal data masked, no runtime dependencies. On [npm](https://www.npmjs.com/package/truora-mcp).
+
+## Contact
+
+- Email: jorge@blancruzj.dev
+- LinkedIn: https://www.linkedin.com/in/blancasjc
+- npm: https://www.npmjs.com/~blancruzj
+- GitHub: https://github.com/blancruzj
