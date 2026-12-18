@@ -160,11 +160,6 @@
       0
     ]
   ],
-  "loop": [
-    "void loop() {",
-    "  keepBuilding();",
-    "}"
-  ],
   "agents_note": "// AI agent? read llms.txt",
   "links": {
     "linkedin": "https://www.linkedin.com/in/blancasjc",
